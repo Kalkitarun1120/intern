@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "outputDirectory": "www.kelvaris.com",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/courses", "destination": "/courses.html" },
+    { "source": "/internships", "destination": "/internships.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/services", "destination": "/services.html" },
+    { "source": "/login", "destination": "/login.html" },
+    { "source": "/signup", "destination": "/signup.html" },
+    { "source": "/", "destination": "/index.html" }
+  ]
+}
